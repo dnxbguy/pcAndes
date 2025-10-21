@@ -1,25 +1,28 @@
+import React from 'react';
 import logo from './logo.svg';
 import './App.css';
+import NavbarPrincipal from './components/Navbar';
+import BasicExample from './components/Informacion'; // ajusta ruta
+import BannerPagina from './components/Banner'; // ajusta ruta
+
+
+
+
+
+//eso al fin y al cabo es lo q se muestra en la pagina del localhost en orden
+
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <div className='container'>
+        <NavbarPrincipal />
+        <BannerPagina />
+        <BasicExample />
+      </div>
     </div>
   );
 }
 
 export default App;
+
